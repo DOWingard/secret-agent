@@ -1,4 +1,4 @@
-module github.com/derekwingard/secret-agent
+module github.com/DOWingard/secret-agent
 
 go 1.25.6
 

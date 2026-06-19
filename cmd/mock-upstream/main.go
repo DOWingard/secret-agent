@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/derekwingard/secret-agent/internal/mockapi"
+	"github.com/DOWingard/secret-agent/internal/mockapi"
 )
 
 func main() {

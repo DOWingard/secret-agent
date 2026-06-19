@@ -5,7 +5,7 @@ import (
 	"io"
 	"net"
 
-	"github.com/derekwingard/secret-agent/internal/store"
+	"github.com/DOWingard/secret-agent/internal/store"
 	xssh "golang.org/x/crypto/ssh"
 	"golang.org/x/crypto/ssh/knownhosts"
 )

@@ -9,9 +9,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/derekwingard/secret-agent/internal/config"
-	"github.com/derekwingard/secret-agent/internal/mockapi"
-	"github.com/derekwingard/secret-agent/internal/sshmed"
+	"github.com/DOWingard/secret-agent/internal/config"
+	"github.com/DOWingard/secret-agent/internal/mockapi"
+	"github.com/DOWingard/secret-agent/internal/sshmed"
 )
 
 const realAPIKey = "sk-live-E2E-ACCEPTANCE-4d8c1b"

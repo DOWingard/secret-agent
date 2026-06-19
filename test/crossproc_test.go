@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/derekwingard/secret-agent/internal/mockapi"
+	"github.com/DOWingard/secret-agent/internal/mockapi"
 )
 
 // crossProcKey is the real credential. It must be found in NONE of the agent

@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/derekwingard/secret-agent/internal/policy"
+	"github.com/DOWingard/secret-agent/internal/policy"
 )
 
 func testMaster() []byte {

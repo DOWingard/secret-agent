@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/derekwingard/secret-agent/internal/mockapi"
+	"github.com/DOWingard/secret-agent/internal/mockapi"
 )
 
 const smokeRealKey = "sk-live-CLI-SMOKE-3e91fa"

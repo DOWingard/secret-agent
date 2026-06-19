@@ -14,10 +14,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/derekwingard/secret-agent/internal/audit"
-	"github.com/derekwingard/secret-agent/internal/policy"
-	"github.com/derekwingard/secret-agent/internal/proxy"
-	"github.com/derekwingard/secret-agent/internal/store"
+	"github.com/DOWingard/secret-agent/internal/audit"
+	"github.com/DOWingard/secret-agent/internal/policy"
+	"github.com/DOWingard/secret-agent/internal/proxy"
+	"github.com/DOWingard/secret-agent/internal/store"
 )
 
 // maxResponseBytes caps the upstream response so the whole body can be buffered

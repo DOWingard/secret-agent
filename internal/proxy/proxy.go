@@ -9,9 +9,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/derekwingard/secret-agent/internal/crypto"
-	"github.com/derekwingard/secret-agent/internal/policy"
-	"github.com/derekwingard/secret-agent/internal/store"
+	"github.com/DOWingard/secret-agent/internal/crypto"
+	"github.com/DOWingard/secret-agent/internal/policy"
+	"github.com/DOWingard/secret-agent/internal/store"
 )
 
 // tokenBytes is the entropy of a proxy token in bytes.

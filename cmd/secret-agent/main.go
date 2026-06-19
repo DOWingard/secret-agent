@@ -18,9 +18,9 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/derekwingard/secret-agent/internal/broker"
-	"github.com/derekwingard/secret-agent/internal/config"
-	"github.com/derekwingard/secret-agent/internal/sshmed"
+	"github.com/DOWingard/secret-agent/internal/broker"
+	"github.com/DOWingard/secret-agent/internal/config"
+	"github.com/DOWingard/secret-agent/internal/sshmed"
 )
 
 func main() {

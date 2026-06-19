@@ -23,9 +23,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/derekwingard/secret-agent/internal/broker"
-	"github.com/derekwingard/secret-agent/internal/config"
-	"github.com/derekwingard/secret-agent/internal/mockapi"
+	"github.com/DOWingard/secret-agent/internal/broker"
+	"github.com/DOWingard/secret-agent/internal/config"
+	"github.com/DOWingard/secret-agent/internal/mockapi"
 	xssh "golang.org/x/crypto/ssh"
 	"golang.org/x/crypto/ssh/knownhosts"
 )

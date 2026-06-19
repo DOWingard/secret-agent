@@ -10,12 +10,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/derekwingard/secret-agent/internal/audit"
-	"github.com/derekwingard/secret-agent/internal/crypto"
-	"github.com/derekwingard/secret-agent/internal/mockapi"
-	"github.com/derekwingard/secret-agent/internal/policy"
-	"github.com/derekwingard/secret-agent/internal/proxy"
-	"github.com/derekwingard/secret-agent/internal/store"
+	"github.com/DOWingard/secret-agent/internal/audit"
+	"github.com/DOWingard/secret-agent/internal/crypto"
+	"github.com/DOWingard/secret-agent/internal/mockapi"
+	"github.com/DOWingard/secret-agent/internal/policy"
+	"github.com/DOWingard/secret-agent/internal/proxy"
+	"github.com/DOWingard/secret-agent/internal/store"
 )
 
 const realKey = "sk-live-EGRESS-SECRET-9b2d7e"

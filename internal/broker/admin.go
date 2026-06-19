@@ -8,11 +8,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/derekwingard/secret-agent/internal/audit"
-	"github.com/derekwingard/secret-agent/internal/crypto"
-	"github.com/derekwingard/secret-agent/internal/policy"
-	"github.com/derekwingard/secret-agent/internal/proxy"
-	"github.com/derekwingard/secret-agent/internal/store"
+	"github.com/DOWingard/secret-agent/internal/audit"
+	"github.com/DOWingard/secret-agent/internal/crypto"
+	"github.com/DOWingard/secret-agent/internal/policy"
+	"github.com/DOWingard/secret-agent/internal/proxy"
+	"github.com/DOWingard/secret-agent/internal/store"
 )
 
 // newAdminMux builds the developer-facing admin API. Every route is guarded by

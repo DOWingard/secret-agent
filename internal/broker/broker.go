@@ -15,12 +15,12 @@ import (
 	"os"
 	"time"
 
-	"github.com/derekwingard/secret-agent/internal/audit"
-	"github.com/derekwingard/secret-agent/internal/config"
-	"github.com/derekwingard/secret-agent/internal/egress"
-	"github.com/derekwingard/secret-agent/internal/policy"
-	"github.com/derekwingard/secret-agent/internal/sshmed"
-	"github.com/derekwingard/secret-agent/internal/store"
+	"github.com/DOWingard/secret-agent/internal/audit"
+	"github.com/DOWingard/secret-agent/internal/config"
+	"github.com/DOWingard/secret-agent/internal/egress"
+	"github.com/DOWingard/secret-agent/internal/policy"
+	"github.com/DOWingard/secret-agent/internal/sshmed"
+	"github.com/DOWingard/secret-agent/internal/store"
 )
 
 // Broker holds the running broker's shared state and the three handlers.
