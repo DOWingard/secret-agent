@@ -1,0 +1,24 @@
+README.md
+  s_49e4150fba26c5::t_1f43b84a61374d 245-248
+  s_49e4150fba26c5::t_14fe142ecc2fd8 31-43
+.gitignore
+  s_49e4150fba26c5::t_385c16524a6c3a 9-13
+LICENSE
+  s_49e4150fba26c5::t_0e06c15a27fdc3 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "28e9b8198c46e92c0e85944a497b0d9bd33c8897",
+  "prompts": {},
+  "sessions": {
+    "s_49e4150fba26c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9cce91e7-f489-4698-8646-831d901763bf",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Derek Wingard <derekwingard@gmail.com>"
+    }
+  }
+}
