@@ -1,0 +1,44 @@
+demo/ssh_demo.sh
+  s_49e4150fba26c5::t_9837607be85609 1-132
+demo/api_demo.sh
+  s_49e4150fba26c5::t_556006b9f4719a 1-129
+test/harness.go
+  s_49e4150fba26c5::t_d25d677e5c0eaa 15
+  s_49e4150fba26c5::t_f42882a51f29a6 1-14,16-285,302-310
+  s_49e4150fba26c5::t_03c862c9d8fdc1 286-287
+  s_49e4150fba26c5::t_b43c3e5b99e313 288-301
+test/crossproc_test.go
+  s_49e4150fba26c5::t_32a9638607edad 128-129
+  s_49e4150fba26c5::t_f3a0fa1debfb7d 131-136
+  s_49e4150fba26c5::t_8392cef60712ab 1-62,71-72,75-127,130,137-234
+  s_49e4150fba26c5::t_c06775559130bf 63-70,73-74
+test/agentclient/main.go
+  s_49e4150fba26c5::t_866a0676ec3b64 1-40
+test/e2e_test.go
+  s_49e4150fba26c5::t_1909556b008779 359-360
+  s_49e4150fba26c5::t_135540227c81ec 430-438,451-453,457-460
+  s_49e4150fba26c5::t_8eadfce73f7f5b 292,294-295,301,304,306,308
+  s_49e4150fba26c5::t_45b8df63798df9 1-218,220-221,223-224,226-228,230,235-237,241-242,247-248,251-259,263-264,267-268,283-291,293,296-300,302-303,305,307,309-358,361-429,439-450,454-456,461-473
+  s_49e4150fba26c5::t_98b3d378326dc3 219,222,225,229,231-234
+  s_49e4150fba26c5::t_d3a46ebec852d7 238-240,243-246,249-250,260-262,265-266,269-282
+cmd/mock-sshd/main.go
+  s_49e4150fba26c5::t_3075f8434c06e7 1-106
+demo/README.md
+  s_49e4150fba26c5::t_1e4dd4ab75a801 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "4a4002f6b6e852cf0a2041b38384fe3f32789711",
+  "prompts": {},
+  "sessions": {
+    "s_49e4150fba26c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9cce91e7-f489-4698-8646-831d901763bf",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Derek Wingard <derekwingard@gmail.com>"
+    }
+  }
+}
