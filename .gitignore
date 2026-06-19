@@ -6,3 +6,8 @@ PLAN.md
 /secret-agent
 /mock-upstream
 /mock-sshd
+
+# Build output and broker runtime state (never publish the store, audit log, or sockets)
+/bin/
+/data/
+/run/

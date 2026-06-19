@@ -28,6 +28,19 @@ A proxy token that leaks is inert anywhere except through the broker. Revoking a
 proxy never touches the real credential; rotating the real credential never
 changes the proxy's identity.
 
+## Quickstart
+
+```bash
+git clone https://github.com/DOWingard/secret-agent
+cd secret-agent
+go build ./... && go test ./...     # build + unit and acceptance suites
+
+# Watch the full proxy -> real-key swap, with proof the agent never sees the key.
+# Both demos self-provision (generate throwaway keys, set their own env):
+bash demo/api_demo.sh               # API-key egress injection  -> DEMO PASSED
+bash demo/ssh_demo.sh               # mediated SSH signing       -> DEMO PASSED
+```
+
 ## Requirements
 
 - Go 1.25+.
@@ -229,3 +242,7 @@ secret-agent set-host              bind a logical SSH host name to a dial addres
 secret-agent audit                 tail recent audit records
 secret-agent ssh HOST COMMAND...   agent-side mediated SSH client
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 Derek Wingard
