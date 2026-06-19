@@ -26,6 +26,7 @@ func (b *Broker) newAdminMux() http.Handler {
 	mux.HandleFunc("POST /proxies", b.guard(b.handleIssueProxy))
 	mux.HandleFunc("DELETE /proxies/{id}", b.guard(b.handleRevoke))
 	mux.HandleFunc("POST /secrets/{id}/rotate", b.guard(b.handleRotate))
+	mux.HandleFunc("POST /hosts", b.guard(b.handleSetHost))
 	mux.HandleFunc("GET /audit", b.guard(b.handleAudit))
 	return mux
 }
@@ -203,6 +204,27 @@ func (b *Broker) handleRotate(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	writeJSON(w, http.StatusOK, map[string]any{"rotated": id})
+}
+
+type setHostReq struct {
+	Name string `json:"name"`
+	Addr string `json:"addr"`
+}
+
+// handleSetHost binds a logical SSH host name to a dial address. This is a
+// deployment concern: the agent and policy use the logical name while the broker
+// dials (and pins) the address.
+func (b *Broker) handleSetHost(w http.ResponseWriter, r *http.Request) {
+	var req setHostReq
+	if !decode(w, r, &req) {
+		return
+	}
+	if req.Name == "" || req.Addr == "" {
+		writeJSON(w, http.StatusBadRequest, map[string]any{"error": "missing name or addr"})
+		return
+	}
+	b.sshServer.SetHost(req.Name, req.Addr)
+	writeJSON(w, http.StatusOK, map[string]any{"name": req.Name, "addr": req.Addr})
 }
 
 func (b *Broker) handleAudit(w http.ResponseWriter, r *http.Request) {
