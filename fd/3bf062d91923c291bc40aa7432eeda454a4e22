@@ -1,0 +1,24 @@
+internal/policy/policy.go
+  s_49e4150fba26c5::t_13e94223a3832f 1-35,38-94
+  s_49e4150fba26c5::t_f483b400134f29 36-37
+internal/policy/ratelimit.go
+  s_49e4150fba26c5::t_c88b51fbbe07fe 1-50
+internal/policy/policy_test.go
+  s_49e4150fba26c5::t_2877c7e12992fa 1-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "fd3bf062d91923c291bc40aa7432eeda454a4e22",
+  "prompts": {},
+  "sessions": {
+    "s_49e4150fba26c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9cce91e7-f489-4698-8646-831d901763bf",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Derek Wingard <derekwingard@gmail.com>"
+    }
+  }
+}
