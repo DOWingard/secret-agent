@@ -1,3 +1,8 @@
 CONTEXT/
 .env
 PLAN.md
+
+# Compiled command binaries (demos build into a tempdir; never commit if built at repo root)
+/secret-agent
+/mock-upstream
+/mock-sshd
