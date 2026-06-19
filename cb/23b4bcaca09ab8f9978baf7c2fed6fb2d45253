@@ -1,0 +1,21 @@
+internal/proxy/proxy_test.go
+  s_49e4150fba26c5::t_c611e34bf76b60 1-190
+internal/proxy/proxy.go
+  s_49e4150fba26c5::t_7d5457aad21ddf 1-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "cb23b4bcaca09ab8f9978baf7c2fed6fb2d45253",
+  "prompts": {},
+  "sessions": {
+    "s_49e4150fba26c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9cce91e7-f489-4698-8646-831d901763bf",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Derek Wingard <derekwingard@gmail.com>"
+    }
+  }
+}
