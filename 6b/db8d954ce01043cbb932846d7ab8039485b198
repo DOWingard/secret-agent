@@ -1,0 +1,21 @@
+internal/crypto/crypto_test.go
+  s_49e4150fba26c5::t_3fd40aaacc80df 1-172
+internal/crypto/crypto.go
+  s_49e4150fba26c5::t_dce9d02bfe384d 1-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "6bdb8d954ce01043cbb932846d7ab8039485b198",
+  "prompts": {},
+  "sessions": {
+    "s_49e4150fba26c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9cce91e7-f489-4698-8646-831d901763bf",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Derek Wingard <derekwingard@gmail.com>"
+    }
+  }
+}
