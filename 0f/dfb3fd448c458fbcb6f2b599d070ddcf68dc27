@@ -1,0 +1,35 @@
+internal/sshmed/client.go
+  s_49e4150fba26c5::t_71386f550e9411 1-96
+internal/sshmed/server.go
+  s_49e4150fba26c5::t_1424743b046867 1-203
+internal/sshmed/sshmed_test.go
+  s_49e4150fba26c5::t_96b5ca6b5470ae 99-101
+  s_49e4150fba26c5::t_dd2f52ec26c956 373-409
+  s_49e4150fba26c5::t_5a02302725005f 227
+  s_49e4150fba26c5::t_2791c49191282f 1-6,8-22,24-98,102-226,228-372,410-424,440-450
+  s_49e4150fba26c5::t_9924166f4eeb72 425-428,432-436,438-439
+  s_49e4150fba26c5::t_80cd8a820d41fa 7,23
+  s_49e4150fba26c5::t_0478e0457b4798 429-431,437
+internal/sshmed/protocol.go
+  s_49e4150fba26c5::t_9399584a374978 1-96
+  s_49e4150fba26c5::t_4d368869ca1cf9 97-100
+internal/sshmed/dial.go
+  s_49e4150fba26c5::t_7c4926a65b03af 1-18,23-42,44,47-70,74-78
+  s_49e4150fba26c5::t_58946104128761 19-22,43,45-46,71-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "0fdfb3fd448c458fbcb6f2b599d070ddcf68dc27",
+  "prompts": {},
+  "sessions": {
+    "s_49e4150fba26c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9cce91e7-f489-4698-8646-831d901763bf",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Derek Wingard <derekwingard@gmail.com>"
+    }
+  }
+}
