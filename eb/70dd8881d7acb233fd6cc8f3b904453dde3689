@@ -1,0 +1,19 @@
+.gitignore
+  s_49e4150fba26c5::t_02bfd2d638f6b5 4-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "eb70dd8881d7acb233fd6cc8f3b904453dde3689",
+  "prompts": {},
+  "sessions": {
+    "s_49e4150fba26c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9cce91e7-f489-4698-8646-831d901763bf",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Derek Wingard <derekwingard@gmail.com>"
+    }
+  }
+}
