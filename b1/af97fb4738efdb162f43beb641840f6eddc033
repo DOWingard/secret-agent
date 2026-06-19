@@ -1,0 +1,55 @@
+internal/store/store_test.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 12
+test/harness.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 26-28
+internal/broker/broker.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 18-23
+cmd/secret-agent/main.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 21-23
+internal/store/store.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 17-18
+internal/egress/egress.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 17-20
+internal/sshmed/server.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 10-14
+internal/sshmed/sshmed_test.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 17-21
+test/crossproc_test.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 18
+cmd/mock-upstream/main.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 12
+internal/sshmed/dial.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 8
+test/e2e_test.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 12-14
+internal/proxy/proxy.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 12-14
+cmd/secret-agent/main_test.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 17
+internal/proxy/proxy_test.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 9-11
+go.mod
+  s_49e4150fba26c5::t_94ef6c06a65f69 1
+internal/broker/admin.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 11-15
+internal/egress/egress_test.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 13-18
+internal/broker/broker_test.go
+  s_49e4150fba26c5::t_94ef6c06a65f69 20-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "b1af97fb4738efdb162f43beb641840f6eddc033",
+  "prompts": {},
+  "sessions": {
+    "s_49e4150fba26c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9cce91e7-f489-4698-8646-831d901763bf",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Derek Wingard <derekwingard@gmail.com>"
+    }
+  }
+}
