@@ -1,0 +1,26 @@
+internal/broker/admin.go
+  s_49e4150fba26c5::t_d6dec74dd41f22 209-229
+  s_49e4150fba26c5::t_c8633adcb97e19 29
+cmd/mock-upstream/main.go
+  s_49e4150fba26c5::t_6e1bb5d030ceb1 1-40
+cmd/secret-agent/main_test.go
+  s_49e4150fba26c5::t_673ddf3d7736ba 1-234
+cmd/secret-agent/main.go
+  s_49e4150fba26c5::t_13704723d71967 1-408
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "f4f3e33bdbcd634ebe585bba1c1967e7e717ea71",
+  "prompts": {},
+  "sessions": {
+    "s_49e4150fba26c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9cce91e7-f489-4698-8646-831d901763bf",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Derek Wingard <derekwingard@gmail.com>"
+    }
+  }
+}
